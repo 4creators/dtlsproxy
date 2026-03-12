@@ -1,0 +1,14 @@
+[package]
+name = "dtls-proxy"
+version = "0.1.0"
+edition = "2024"
+description = "A DTLS Man-in-the-Middle proxy for traffic interception and inspection"
+
+[dependencies]
+openssl = "0.10"
+rcgen = "0.14.7"
+clap = { version = "4", features = ["derive"] }
+log = "0.4"
+env_logger = "0.11"
+hex = "0.4"
+anyhow = "1"
